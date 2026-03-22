@@ -6,21 +6,13 @@
                 <div>
                     <h1>Travel</h1>
                     <ul id="sites">
+                        {{#each trips}}
                         <li>
-                            <a href="travel.html"><img src="images/reef1.jpg"></a>
-                            <h2><a href="travel.html">Gale Reef</a></h2>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                            <a href="travel.html"><img src="images/{{image}}"></a>
+                            <h2><a href="travel.html">{{name}}</a></h2>
+                            <p>{{description}}</p>
                         </li>
-                        <li>
-                            <a href="travel.html"><img src="images/reef2.jpg"></a>
-                            <h2><a href="travel.html">Dawson's Reef</a></h2>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                        </li>
-                        <li>
-                            <a href="travel.html"><img src="images/reef3.jpg"></a>
-                            <h2><a href="travel.html">Claire's REEF</a></h2>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                        </li>
+                        {{/each}}
                     </ul>
                 </div>
             </div>

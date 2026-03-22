@@ -1,0 +1,32 @@
+[
+  {
+    "code": "REEF1",
+    "name": "Gale Reef",
+    "length": "4 nights / 5 days",
+    "start": "2025-06-01",
+    "resort": "Gale Reef Resort",
+    "perPerson": "799.00",
+    "image": "reef1.jpg",
+    "description": "Enjoy the breathtaking beauty of Gale Reef on this unforgettable getaway."
+  },
+  {
+    "code": "REEF2",
+    "name": "Dawson's Reef",
+    "length": "4 nights / 5 days",
+    "start": "2025-07-01",
+    "resort": "Dawsons Reef Resort",
+    "perPerson": "899.00",
+    "image": "reef2.jpg",
+    "description": "Discover the wonders of Dawsons Reef on this amazing tropical escape."
+  },
+  {
+    "code": "REEF3",
+    "name": "Claires Reef",
+    "length": "4 nights / 5 days",
+    "start": "2025-08-01",
+    "resort": "Claires Reef Resort",
+    "perPerson": "999.00",
+    "image": "reef3.jpg",
+    "description": "Experience the magic of Claires Reef on this luxurious island retreat."
+  }
+]
